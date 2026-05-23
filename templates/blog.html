@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <h1>Research Log</h1>
+  
+  <div class="article-list">
+    {% for article in articles %}
+      <article>
+        <h2><a href="{{ SITEURL }}/{{ article.url }}">{{ article.title }}</a></h2>
+        <div class="summary">
+          {{ article.summary }}
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+
+  {% if articles_page and articles_page.has_other_pages() %}
+    {% include 'pagination.html' %}
+  {% endif %}
+{% endblock %}

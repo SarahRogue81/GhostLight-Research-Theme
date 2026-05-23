@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <main class="page-container">
+    <article class="page-content">
+      {# The page title comes from the top header line of your AsciiDoc file #}
+      <h1>{{ page.title }}</h1>
+      
+      {# page.content injects the fully rendered body text from your AsciiDoc #}
+      <div class="body">
+        {{ page.content }}
+      </div>
+    </article>
+  </main>
+{% endblock %}

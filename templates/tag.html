@@ -1,3 +1,14 @@
-{% extends 'index.html' %}
+{% extends "base.html" %}
 
-{% block title %}{{ tag }} - {{ SITENAME }}{% endblock %}
+{% block content %}
+  <main class="page-container">
+    <article class="page-content">
+      <h1>under construction</h1>
+      
+      {# page.content injects the fully rendered body text from your AsciiDoc #}
+      <div class="body">
+          under construction
+      </div>
+    </article>
+  </main>
+{% endblock %}
