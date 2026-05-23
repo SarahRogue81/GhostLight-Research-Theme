@@ -51,10 +51,15 @@
     <a href="{{ SITEURL }}/">
         <button class="secondary sr-theme-dark">home</button>
     </a>
+    <a href="{{ SITEURL }}/blog.html">
+        <button class="secondary sr-theme-dark">blog</button>
+    </a>
     {% for page in pages %}
-        <a href="{{ SITEURL }}/{{ page.url }}">
-            <button class="secondary sr-theme-dark">{{ page.title }}</button>
-        </a>
+        {% if page.url != '' %}
+            <a href="{{ SITEURL }}/{{ page.url }}">
+                <button class="secondary sr-theme-dark">{{ page.title }}</button>
+            </a>
+        {% endif %}
     {% endfor %}
 </nav>
 
